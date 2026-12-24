@@ -73,7 +73,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jfdelnero/HxCFloppyEmulator.git
-        commit: 445ba72aa7dd6f6300b6f1794e65544a03f4fa57
+        commit: 8dafcfb51a920d4a75302deaff5bd304186e06c0
+        tag: HxCFloppyEmulator_V2_22_2_2
       - type: file
         path: fr.free.hxc2001.HxCFloppyEmulator.appdata.xml
       - type: file
